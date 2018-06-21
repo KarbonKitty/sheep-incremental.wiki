@@ -1,5 +1,3 @@
-# Long form ideas for the future
-
 ### Territory
 
 Limits - make idea of borders alive, and make some border-related building that will increase the territory limit of the tribe?
