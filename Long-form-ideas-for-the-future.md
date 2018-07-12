@@ -19,11 +19,10 @@ Territory in general might need more thorough work. Perhaps separate _controlled
  - Cyber-Age
  - Space Age
 
-### The Six Rings
+### The Four Rings
 
  - Research (folklore -> philosophy -> naturalism -> scientific method -> research teams -> Internet -> ?)
  - Warfare (tribal -> city-state military -> feudal -> mercenaries -> standing army -> total war -> proxy wars)
- - Faith (animism/shamanism -> polytheism -> religious intolerance -> ? -> religious tolerance -> secularism? -> ?)
- - Culture (
- - Espionage and influence (cave painting -> treasuries -> spying -> ? -> hybrid war)
  - Exploration (wandering -> trade route searching -> maritime exploration -> colonialism -> geological surveys)
+ - Influence (produced using Faith, Culture, Espionage?)
+ - Happiness/Popularity (produced using Faith, Culture?)
