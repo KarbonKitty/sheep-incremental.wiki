@@ -2,7 +2,7 @@
 
 ### <a name="population">Population</a>
 
-Your sheep are a critical part of your civilisation. Catering for their needs is a main impetus for growing your industry, besides the era advancement; on the other hand, their work is also necessary for that same industry to grow. Population is tied to most other concepts, but most importantly (Food and agriculture)[#food], (Manufacturing)[#manufacturing], (Culture)[#culture] and (Spirituality)[#spirituality].
+Your sheep are a critical part of your civilisation. Catering for their needs is a main impetus for growing your industry, besides the era advancement; on the other hand, their work is also necessary for that same industry to grow. Population is tied to most other concepts, but most importantly [Food and agriculture](#food), (Manufacturing)[#manufacturing], (Culture)[#culture] and (Spirituality)[#spirituality].
 
 There are three major parts of your population: workers, specialists and heroes. Workers are your basic sheep - they work in agriculture, resource extraction and manufacturing, and are interchangeable - you need to keep them happy and well-fed, but there is no need to train them. Specialists are trained to perform special roles - such as partaking in (Expeditions)[#expeditions], but other than that they have no identity; every Explorer is like every other one. Finally, heroes are expensive, unique sheep - such as Philosopher, who perform (Research)[#research]. They might have special skills and abilities that aren't easy to replicate.
 
